@@ -7,7 +7,8 @@ const CONFIG = {
     slides: [
       { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Colorful_lines_of_code_%28Unsplash%29.jpg/330px-Colorful_lines_of_code_%28Unsplash%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail", alt: "Colorful lines of code on a screen", caption: "Slide one" },
       { src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdG88tBbY7cJzuWzTcD2KsRseb_MRRkSx4r6Ch-yvmsA&s=10", alt: "Featured image two", caption: "Slide two" },
-      { src: "https://picsum.photos/id/1043/1200/750", alt: "Featured image three", caption: "Slide three" }
+      { src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCofgnuQDblFykn09W4imJXpbHvswZCiawhuyh7gmdlLI_VtGeVVpqkT62&s=10", alt: "Featured image three", caption: "Slide three" }
+      //picture ang tag utro ser tas mga comment.
     ]
   },
 
